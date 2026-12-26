@@ -3,1003 +3,174 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<meta name="description" content="Ayush Yadav - risk-first finance analyst. FRM Part I (GARP), FMVA, B.Tech CSE (NIT Kurukshetra). Valuation, credit and portfolio risk, and the analytics behind them.">
+<title>Ayush Yadav, Financial Analyst</title>
+<meta name="description" content="Financial analyst in Gurugram with investment banking, research and data experience. FRM Part I, FMVA, NISM Series XV, B.Tech CSE from NIT Kurukshetra.">
 <meta name="author" content="Ayush Yadav">
-<meta name="color-scheme" content="light dark">
-<meta name="theme-color" content="#0F5568">
+<meta name="theme-color" content="#0A3340">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/svg+xml" href="favicon.svg">
 <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
 <link rel="icon" type="image/png" sizes="16x16" href="favicon-16.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="canonical" href="https://ayushyadav168.github.io/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://ayushyadav168.github.io/">
-<meta property="og:title" content="Ayush Yadav — Risk, Valuation &amp; Investment Banking">
-<meta property="og:description" content="Ayush Yadav - risk-first finance analyst. FRM Part I (GARP), FMVA, B.Tech CSE (NIT Kurukshetra). Valuation, credit and portfolio risk, and the analytics behind them.">
+<meta property="og:title" content="Ayush Yadav, Financial Analyst">
+<meta property="og:description" content="Financial analyst in Gurugram with investment banking, research and data experience. FRM Part I, FMVA, NISM Series XV, B.Tech CSE from NIT Kurukshetra.">
 <meta property="og:image" content="https://ayushyadav168.github.io/apple-touch-icon.png">
 <meta name="twitter:card" content="summary">
-<meta name="twitter:image" content="https://ayushyadav168.github.io/apple-touch-icon.png">
 <style>
-  *{margin:0}
-  img{max-width:100%}
-  [hidden]{display:none!important}
+@font-face{font-family:"Schibsted Grotesk";src:url(fonts/schibsted-grotesk-latin-ext-wght-normal.woff2) format("woff2");font-weight:400 900;font-display:swap;unicode-range:U+0100-02BA,U+1E00-1E9F,U+20A0-20C0}
+@font-face{font-family:"Schibsted Grotesk";src:url(fonts/schibsted-grotesk-latin-wght-normal.woff2) format("woff2");font-weight:400 900;font-display:swap;unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122}
+:root{--deep:#0A3340;--teal:#0F5568;--pale:#E9F1F3;--line:#CBD9DD;--ink:#17262C;--soft:#4A5D65;--sand:#F0C987}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{font:400 1.0625rem/1.6 "Schibsted Grotesk",system-ui,sans-serif;color:var(--ink);background:#fff;-webkit-user-select:none;user-select:none}
+.copyable,.copyable *{-webkit-user-select:text;user-select:text}
+a{color:var(--teal)}
+:focus-visible{outline:3px solid var(--sand);outline-offset:3px;border-radius:2px}
+.w{max-width:1120px;margin:0 auto;padding-inline:24px}
+.skip{position:absolute;left:-999px}.skip:focus{left:16px;top:12px;z-index:9;background:#fff;padding:8px 14px}
+.top{position:sticky;top:0;z-index:5;background:var(--deep);color:#fff}
+.top .w{display:flex;align-items:center;gap:28px;min-height:64px}
+.top a{color:#fff;text-decoration:none}
+.name{font-weight:700;font-size:1.125rem;margin-right:auto;white-space:nowrap}
+.top nav{display:flex;gap:24px;font-size:.9688rem}
+.top nav a:hover{text-decoration:underline;text-underline-offset:6px}
+.btn{display:inline-block;background:var(--sand);color:var(--deep)!important;font-weight:650;padding:11px 20px;border-radius:4px;text-decoration:none;white-space:nowrap}
+.btn:hover{background:#F7DBA9}
+.top .btn{padding:8px 16px;font-size:.9688rem}
+.hero{background:var(--deep);color:#fff;padding:64px 0 128px}
+.hero .w{display:grid;grid-template-columns:minmax(0,1.55fr) minmax(0,1fr);gap:72px;align-items:end}
+h1{font-size:clamp(2.5rem,5.6vw,4.25rem);line-height:1.04;letter-spacing:-.025em;font-weight:700;text-wrap:balance}
+.hero p{color:#D3E2E6;font-size:1.1875rem;max-width:36em;margin:24px 0 32px}
+.acts{display:flex;flex-wrap:wrap;gap:14px 26px;align-items:center}
+.acts a:not(.btn){color:#fff;text-underline-offset:5px}
+.facts{font-size:1rem}
+.facts div{display:grid;grid-template-columns:6.6rem 1fr;gap:12px;padding:11px 0;border-top:1px solid #2F5561}
+.facts dt{color:#A9C3CA}.facts dd{margin:0}
+.pick{margin-top:-80px;position:relative}
+.pick .box{background:#fff;border:1px solid var(--line);border-top:4px solid var(--sand);padding:28px 32px 32px}
+.pick h2{font-size:1.25rem;letter-spacing:0;margin-bottom:16px}
+[role=tablist]{display:flex;flex-wrap:wrap;gap:8px}
+[role=tab]{font:inherit;font-weight:550;color:var(--teal);background:#fff;border:1px solid var(--line);padding:9px 16px;border-radius:4px;cursor:pointer}
+[role=tab]:hover{border-color:var(--teal)}
+[role=tab][aria-selected=true]{background:var(--teal);border-color:var(--teal);color:#fff}
+.rl{font-size:1.25rem;line-height:1.45;max-width:42em;margin:24px 0 20px}
+.proof{list-style:none;padding:0;display:grid;grid-template-columns:repeat(3,1fr);gap:28px}
+.proof a{display:block;text-decoration:none;color:inherit;border-top:2px solid var(--teal);padding-top:12px;height:100%}
+.proof strong{display:block;color:var(--teal)}.proof a:hover strong{text-decoration:underline}
+.proof span{color:var(--soft)}
+[hidden]{display:none!important}
+section.s{padding:88px 0 0}
+h2{font-size:clamp(1.75rem,3vw,2.25rem);line-height:1.15;letter-spacing:-.015em;font-weight:700;text-wrap:balance}
+h3{font-size:1.3125rem;line-height:1.3;font-weight:650}
+.intro{color:var(--soft);max-width:40em;margin-top:12px}
+.job{display:grid;grid-template-columns:220px minmax(0,1fr);gap:40px;padding:32px 0;border-top:1px solid var(--line)}
+.jobs{margin-top:32px}
+.job .when{font-weight:650}.job .org{color:var(--soft)}
+.job ul{padding-left:1.1em;margin-top:12px;max-width:44em}.job li{margin-bottom:8px}.job li::marker{color:var(--teal)}
+.band{background:var(--pale);margin-top:88px;padding:80px 0}
+.case{display:grid;grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:64px;align-items:center;background:#fff;padding:36px 40px;margin-top:20px}
+.case p{margin-top:12px;max-width:38em}.case .tools{color:var(--soft);margin-top:4px}
+.bars figcaption{font-weight:650;margin-bottom:16px}
+.bars{margin:0}
+.bar{display:grid;grid-template-columns:1fr auto;gap:4px 12px;margin-bottom:18px}
+.bar i{grid-column:1/-1;height:14px;width:var(--w);background:#9DB9C1}.bar i.hi{background:var(--teal)}
+.bar b{order:0}.bar i{order:1}
+.posts{list-style:none;padding:0;margin:32px 0 24px}
+.posts a{display:grid;grid-template-columns:120px minmax(0,1fr) minmax(0,1.25fr);gap:32px;padding:22px 0;border-top:1px solid var(--line);text-decoration:none;color:inherit}
+.posts time{color:var(--soft)}.pt{font-weight:650;font-size:1.125rem;line-height:1.35;color:var(--teal)}.pd{color:var(--soft)}
+.posts a:hover .pt{text-decoration:underline;text-underline-offset:4px}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:36px 64px;margin-top:32px}
+.duo p{margin-top:6px;max-width:34em}
+.cred{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.6fr);gap:64px;margin-top:32px}
+.cred dl div{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.2fr);gap:24px;padding:13px 0;border-top:1px solid var(--line)}
+.cred dt{font-weight:650}.cred dd{margin:0;color:var(--soft)}
+.end{background:var(--deep);color:#fff;margin-top:96px;padding:72px 0 40px}
+.end .g{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:64px;align-items:end}
+.end p{color:#D3E2E6;margin:14px 0 26px;max-width:32em}
+.end ul{list-style:none;padding:0}.end li{border-top:1px solid #2F5561;padding:12px 0}.end li a{color:#fff;text-underline-offset:5px;overflow-wrap:anywhere}
+.end small{display:block;margin-top:56px;color:#A9C3CA;font-size:.9375rem}
+@media(max-width:860px){
+.top nav{display:none}
+.hero{padding:44px 0 120px}
+.hero .w,.case,.cred,.end .g,.job,.duo{grid-template-columns:minmax(0,1fr);gap:28px}
+.job{gap:10px}.proof{grid-template-columns:1fr;gap:18px}
+.pick .box{padding:24px 20px}.case{padding:26px 22px}
+.posts a{grid-template-columns:1fr;gap:4px}
+section.s{padding-top:64px}.band{margin-top:64px;padding:56px 0}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
-<title>Ayush Yadav</title>
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&family=IBM+Plex+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,400..600&display=swap">
-
-<style>
-/* Layout: sticky top band carrying name, standing facts and theme control, with the section nav on a second row beneath it; one measured column of sections below. */
-:root{
-  --bg:#F1F4F6;
-  --surface:#FFFFFF;
-  --surface-2:#E5EAEF;
-  --ink:#111820;
-  --muted:#56637A;
-  --line:#D4DBE2;
-  --accent:#0F5568;
-  --accent-soft:#D7E7EB;
-  --signal:#953722;
-  --signal-soft:#F2DED8;
-  --positive:#2B6648;
-  --band:#FFFFFF;
-
-  --display:'Archivo','Helvetica Neue',Arial,sans-serif;
-  --body:'Source Serif 4',Georgia,'Times New Roman',serif;
-  --mono:'IBM Plex Mono',ui-monospace,SFMono-Regular,Menlo,monospace;
-}
-@media (prefers-color-scheme: dark){
-  :root:not([data-theme="light"]){
-    --bg:#0C1115;
-    --surface:#141B21;
-    --surface-2:#1C252D;
-    --ink:#E6EBEF;
-    --muted:#95A4B4;
-    --line:#222C35;
-    --accent:#6DBFD4;
-    --accent-soft:#14323B;
-    --signal:#E59478;
-    --signal-soft:#3A2219;
-    --positive:#78C59F;
-    --band:#10171C;
-    color-scheme:dark;
-  }
-}
-:root[data-theme="dark"]{
-  --bg:#0C1115;
-  --surface:#141B21;
-  --surface-2:#1C252D;
-  --ink:#E6EBEF;
-  --muted:#95A4B4;
-  --line:#222C35;
-  --accent:#6DBFD4;
-  --accent-soft:#14323B;
-  --signal:#E59478;
-  --signal-soft:#3A2219;
-  --positive:#78C59F;
-  --band:#10171C;
-  color-scheme:dark;
-}
-
-*{box-sizing:border-box}
-body{
-  background:var(--bg);
-  color:var(--ink);
-  font-family:var(--body);
-  font-size:1rem;
-  line-height:1.6;
-  -webkit-font-smoothing:antialiased;
-  -webkit-user-select:none;
-  user-select:none;
-  -webkit-touch-callout:none;
-}
-/* contact details stay selectable — people need to copy them */
-.cx-value,.cx-value a{-webkit-user-select:text;user-select:text;-webkit-touch-callout:default}
-::selection{background:var(--accent);color:var(--band)}
-h1,h2,h3,h4{font-family:var(--display);text-wrap:balance;margin:0;line-height:1.1}
-p{margin:0}
-a{color:var(--accent)}
-a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:2px}
-.num{font-variant-numeric:tabular-nums}
-
-/* ---------- top band ---------- */
-.topbar{
-  position:sticky;
-  top:env(safe-area-inset-top,0px);
-  z-index:30;
-  background:var(--band);
-  border-bottom:1px solid var(--line);
-}
-.band-inner{
-  max-width:1120px;margin:0 auto;
-  padding-left:max(16px,env(safe-area-inset-left,0px));
-  padding-right:max(16px,env(safe-area-inset-right,0px));
-}
-.band-top{
-  padding-block:11px;
-  display:flex;align-items:center;gap:12px 22px;flex-wrap:wrap;min-width:0;
-}
-.brand{display:flex;align-items:baseline;gap:11px;flex-wrap:wrap;min-width:0;margin-right:auto}
-.brand-name{
-  font-family:var(--display);
-  font-variation-settings:'wdth' 86,'wght' 780;
-  font-size:1.02rem;letter-spacing:.015em;text-transform:uppercase;white-space:nowrap;
-}
-.brand-role{
-  font-family:var(--mono);font-size:.64rem;letter-spacing:.11em;
-  text-transform:uppercase;color:var(--accent);white-space:nowrap;
-}
-.facts{display:flex;gap:7px;flex-wrap:wrap;min-width:0}
-.fact{
-  font-family:var(--mono);font-size:.62rem;letter-spacing:.07em;text-transform:uppercase;
-  color:var(--muted);border:1px solid var(--line);padding:3px 8px;white-space:nowrap;
-}
-.theme-btn{
-  font-family:var(--mono);font-size:.62rem;letter-spacing:.09em;text-transform:uppercase;
-  background:transparent;color:var(--accent);border:1px solid var(--line);
-  padding:6px 11px;cursor:pointer;flex:0 0 auto;
-  display:inline-flex;align-items:center;gap:7px;min-width:92px;justify-content:center;
-}
-.theme-btn:hover{border-color:var(--accent)}
-.theme-btn .glyph{font-size:.8rem;line-height:1}
-
-.band-nav{border-top:1px solid var(--line);overflow-x:auto;-webkit-overflow-scrolling:touch}
-.band-nav .band-inner{display:flex;gap:20px;padding-block:9px;min-width:max-content}
-.band-nav a{
-  font-family:var(--mono);font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;
-  color:var(--muted);text-decoration:none;white-space:nowrap;padding-bottom:2px;
-  border-bottom:1px solid transparent;
-}
-.band-nav a:hover{color:var(--ink);border-bottom-color:var(--accent)}
-
-/* ---------- shell ---------- */
-.shell{
-  max-width:1120px;margin:0 auto;
-  padding-left:max(16px,env(safe-area-inset-left,0px));
-  padding-right:max(16px,env(safe-area-inset-right,0px));
-  padding-block:0 72px;
-}
-@media (min-width:980px){.shell{padding-block:0 96px}}
-.main{min-width:0;max-width:1000px}
-
-/* ---------- section scaffolding ---------- */
-section{padding-block:52px;border-top:1px solid var(--line)}
-section:first-of-type{border-top:0}
-.eyebrow{
-  font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;text-transform:uppercase;
-  color:var(--accent);margin-bottom:18px;display:block;
-}
-h2{
-  font-variation-settings:'wdth' 92,'wght' 680;
-  font-size:clamp(1.35rem,3.4vw,1.8rem);letter-spacing:-.01em;margin-bottom:10px;
-}
-.lede{color:var(--muted);max-width:62ch;margin-bottom:26px}
-
-/* ---------- hero ---------- */
-.hero{padding-block:48px 44px}
-@media (min-width:980px){.hero{padding-block:84px 56px}}
-.hero h1{
-  font-variation-settings:'wdth' 84,'wght' 800;
-  font-size:clamp(2.5rem,8.5vw,4.6rem);
-  letter-spacing:-.035em;line-height:.92;text-transform:uppercase;
-}
-.hero-role{
-  font-family:var(--mono);font-size:.74rem;letter-spacing:.1em;
-  text-transform:uppercase;color:var(--accent);margin-top:20px;
-}
-.hero-pitch{font-size:clamp(1.05rem,2.4vw,1.28rem);line-height:1.52;max-width:60ch;margin-top:20px}
-.hero-pitch b{font-weight:600;color:var(--ink)}
-.hero-where{
-  margin-top:22px;font-family:var(--mono);font-size:.72rem;
-  letter-spacing:.05em;color:var(--muted);text-transform:uppercase;
-}
-
-/* ---------- stats ---------- */
-.stats{
-  display:grid;grid-template-columns:repeat(2,minmax(0,1fr));
-  gap:1px;background:var(--line);border:1px solid var(--line);margin-top:36px;
-}
-@media (min-width:720px){.stats{grid-template-columns:repeat(4,minmax(0,1fr))}}
-.stat{background:var(--surface);padding:18px 16px;min-width:0}
-.stat-fig{
-  font-family:var(--display);font-variation-settings:'wdth' 88,'wght' 720;
-  font-size:1.5rem;letter-spacing:-.02em;font-variant-numeric:tabular-nums;
-}
-.stat-label{
-  font-family:var(--mono);font-size:.64rem;letter-spacing:.07em;
-  text-transform:uppercase;color:var(--muted);margin-top:7px;line-height:1.6;
-}
-
-/* ---------- about ---------- */
-.about{display:grid;gap:30px;align-items:start}
-@media (min-width:880px){.about{grid-template-columns:minmax(0,1.5fr) minmax(0,1fr);gap:48px}}
-.about-prose{min-width:0;display:grid;gap:16px}
-.about-prose p{font-size:1.01rem;line-height:1.62;max-width:60ch}
-.about-prose p b{font-weight:600}
-.about-lead{font-size:1.13rem!important;line-height:1.52!important}
-.vision{
-  border-left:3px solid var(--accent);background:var(--accent-soft);
-  padding:18px 20px;margin-top:6px;
-}
-.vision-label{
-  font-family:var(--mono);font-size:.62rem;letter-spacing:.13em;
-  text-transform:uppercase;color:var(--accent);
-}
-.vision p{
-  font-family:var(--display);font-variation-settings:'wdth' 94,'wght' 620;
-  font-size:clamp(1.05rem,2.3vw,1.24rem);line-height:1.34;letter-spacing:-.01em;
-  margin-top:10px;color:var(--ink);
-}
-.about-side{min-width:0;display:grid;gap:1px;background:var(--line);border:1px solid var(--line)}
-.side-row{background:var(--surface);padding:15px 17px;min-width:0}
-.side-label{
-  font-family:var(--mono);font-size:.61rem;letter-spacing:.11em;
-  text-transform:uppercase;color:var(--muted);
-}
-.side-value{
-  font-family:var(--display);font-variation-settings:'wdth' 92,'wght' 650;
-  font-size:.97rem;margin-top:6px;line-height:1.3;
-}
-.side-note{
-  font-family:var(--mono);font-size:.63rem;letter-spacing:.05em;
-  color:var(--muted);margin-top:6px;line-height:1.75;text-transform:uppercase;
-}
-
-/* ---------- practice cards ---------- */
-.tracks{display:grid;gap:1px;background:var(--line);border:1px solid var(--line)}
-@media (min-width:860px){.tracks{grid-template-columns:repeat(3,minmax(0,1fr))}}
-.track{background:var(--surface);padding:22px 20px 24px;min-width:0}
-.track h3{font-variation-settings:'wdth' 92,'wght' 680;font-size:1.02rem;margin-bottom:12px}
-.track ul{margin:0;padding:0;list-style:none;display:grid;gap:7px}
-.track li{font-size:.9rem;color:var(--muted);padding-left:14px;position:relative;line-height:1.5}
-.track li::before{content:"";position:absolute;left:0;top:.62em;width:5px;height:1px;background:var(--accent)}
-
-/* ---------- experience ---------- */
-.roles{display:grid;gap:0}
-.role{
-  padding-block:24px;border-top:1px solid var(--line);
-  display:grid;gap:4px 28px;grid-template-columns:1fr;min-width:0;
-}
-.role:first-child{border-top:0;padding-top:0}
-@media (min-width:860px){.role{grid-template-columns:172px minmax(0,1fr)}}
-.role-when{
-  font-family:var(--mono);font-size:.7rem;letter-spacing:.05em;
-  color:var(--muted);text-transform:uppercase;padding-top:5px;
-}
-.role-body{min-width:0}
-.role-title{
-  font-family:var(--display);font-variation-settings:'wdth' 92,'wght' 700;
-  font-size:1.06rem;letter-spacing:-.005em;
-}
-.role-org{
-  font-family:var(--mono);font-size:.72rem;letter-spacing:.05em;
-  color:var(--accent);margin-top:5px;text-transform:uppercase;
-}
-.role-body ul{margin:13px 0 0;padding:0;list-style:none;display:grid;gap:9px}
-.role-body li{font-size:.93rem;padding-left:16px;position:relative;color:var(--ink);line-height:1.55}
-.role-body li::before{content:"";position:absolute;left:0;top:.66em;width:7px;height:1px;background:var(--muted)}
-.role-body li b{font-weight:600}
-
-/* ---------- case study ---------- */
-.case{border:1px solid var(--line);background:var(--surface)}
-.case-head{padding:22px 20px;border-bottom:1px solid var(--line)}
-.case-head h3{
-  font-variation-settings:'wdth' 90,'wght' 720;
-  font-size:clamp(1.1rem,2.6vw,1.3rem);letter-spacing:-.01em;
-}
-.case-sub{
-  font-family:var(--mono);font-size:.68rem;letter-spacing:.06em;
-  text-transform:uppercase;color:var(--muted);margin-top:9px;
-}
-.case-grid{display:grid;gap:1px;background:var(--line)}
-@media (min-width:780px){.case-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.case-cell{background:var(--surface);padding:20px;min-width:0}
-.case-cell h4{
-  font-family:var(--mono);font-size:.64rem;letter-spacing:.11em;text-transform:uppercase;
-  color:var(--accent);font-weight:500;margin-bottom:12px;
-}
-.case-cell p{font-size:.91rem;color:var(--muted);line-height:1.58}
-.case-cell p + p{margin-top:10px}
-.case-cell p b{color:var(--ink);font-weight:600}
-.inline-code{font-family:var(--mono);font-size:.78rem}
-.fixlist{margin:0;padding:0;list-style:none;display:grid;gap:9px}
-.fixlist li{
-  font-size:.88rem;color:var(--muted);line-height:1.5;
-  display:grid;grid-template-columns:auto 1fr;gap:9px;min-width:0;
-}
-.fixlist code{
-  font-family:var(--mono);font-size:.74rem;color:var(--signal);
-  background:var(--signal-soft);padding:1px 5px;white-space:nowrap;align-self:start;
-}
-.case-foot{
-  padding:16px 20px;border-top:1px solid var(--line);
-  font-family:var(--mono);font-size:.66rem;letter-spacing:.06em;
-  text-transform:uppercase;color:var(--muted);line-height:1.9;
-}
-.check{color:var(--positive)}
-
-/* ---------- signals table ---------- */
-.signals-wrap{overflow-x:auto;border:1px solid var(--line);background:var(--surface)}
-table{border-collapse:collapse;width:100%;min-width:480px;font-size:.89rem}
-th,td{text-align:left;padding:11px 16px;border-bottom:1px solid var(--line);vertical-align:top}
-th{
-  font-family:var(--mono);font-size:.63rem;letter-spacing:.1em;text-transform:uppercase;
-  color:var(--muted);font-weight:500;background:var(--surface-2);
-}
-tbody tr:last-child td{border-bottom:0}
-td:first-child{font-weight:600;white-space:nowrap}
-td:last-child{color:var(--muted)}
-.thresh{font-family:var(--mono);font-size:.78rem;font-variant-numeric:tabular-nums;color:var(--signal);white-space:nowrap}
-
-/* ---------- framework steps ---------- */
-.steps{display:grid;gap:1px;background:var(--line);border:1px solid var(--line)}
-@media (min-width:620px){.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (min-width:980px){.steps{grid-template-columns:repeat(4,minmax(0,1fr))}}
-.step{background:var(--surface);padding:16px;min-width:0}
-.step-last{background:var(--surface-2)}
-.step-n{
-  font-family:var(--mono);font-size:.64rem;letter-spacing:.08em;
-  color:var(--accent);font-variant-numeric:tabular-nums;
-}
-.step-name{
-  font-family:var(--display);font-variation-settings:'wdth' 92,'wght' 660;
-  font-size:.96rem;margin-top:7px;
-}
-.step p{font-size:.84rem;color:var(--muted);margin-top:6px;line-height:1.5}
-
-/* ---------- projects ---------- */
-.projects{display:grid;gap:1px;background:var(--line);border:1px solid var(--line)}
-@media (min-width:780px){.projects{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.proj{background:var(--surface);padding:20px;min-width:0;display:flex;flex-direction:column;gap:10px}
-.proj-top{display:flex;justify-content:space-between;align-items:baseline;gap:12px;flex-wrap:wrap}
-.proj h3{font-variation-settings:'wdth' 92,'wght' 700;font-size:1rem}
-.chip{
-  font-family:var(--mono);font-size:.6rem;letter-spacing:.08em;text-transform:uppercase;
-  color:var(--accent);border:1px solid var(--accent);padding:2px 6px;white-space:nowrap;
-}
-.proj p{font-size:.89rem;color:var(--muted);line-height:1.55}
-.proj-metric{
-  font-family:var(--mono);font-size:.67rem;letter-spacing:.06em;text-transform:uppercase;
-  color:var(--ink);margin-top:auto;padding-top:6px;font-variant-numeric:tabular-nums;
-}
-
-/* ---------- notes / linkedin ---------- */
-.notes{display:grid;gap:1px;background:var(--line);border:1px solid var(--line)}
-@media (min-width:780px){.notes{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.note{background:var(--surface);padding:20px;min-width:0;display:flex;flex-direction:column;gap:10px}
-.note-tag{
-  font-family:var(--mono);font-size:.6rem;letter-spacing:.1em;text-transform:uppercase;
-  color:var(--muted);
-}
-.note h3{font-variation-settings:'wdth' 90,'wght' 700;font-size:1.04rem;letter-spacing:-.01em}
-.note p{font-size:.9rem;color:var(--muted);line-height:1.55}
-.note-take{
-  font-size:.88rem;color:var(--ink);border-left:2px solid var(--accent);
-  padding-left:12px;margin-top:auto;line-height:1.5;
-}
-.note-cta{
-  grid-column:1/-1;background:var(--surface-2);padding:20px;min-width:0;
-  display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap;
-}
-.note-cta p{font-size:.95rem;max-width:52ch;min-width:0}
-.btn{
-  font-family:var(--mono);font-size:.66rem;letter-spacing:.1em;text-transform:uppercase;
-  color:var(--band);background:var(--accent);text-decoration:none;
-  padding:10px 16px;white-space:nowrap;border:1px solid var(--accent);
-}
-.btn:hover{background:transparent;color:var(--accent)}
-
-/* ---------- ventures ---------- */
-.ventures{display:grid;gap:18px}
-@media (min-width:780px){.ventures{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.venture{border-left:2px solid var(--accent);padding:2px 0 2px 18px;min-width:0}
-.venture h3{font-variation-settings:'wdth' 92,'wght' 700;font-size:1.02rem}
-.venture .role-org{margin-top:4px}
-.venture p{font-size:.9rem;color:var(--muted);margin-top:10px;line-height:1.55}
-
-/* ---------- credentials ---------- */
-.creds{display:grid;gap:1px;background:var(--line);border:1px solid var(--line)}
-@media (min-width:720px){.creds{grid-template-columns:repeat(2,minmax(0,1fr))}}
-.cred{background:var(--surface);padding:18px 20px;min-width:0}
-.cred-name{font-family:var(--display);font-variation-settings:'wdth' 92,'wght' 660;font-size:.98rem}
-.cred-meta{
-  font-family:var(--mono);font-size:.65rem;letter-spacing:.06em;text-transform:uppercase;
-  color:var(--muted);margin-top:7px;line-height:1.7;
-}
-.cred-status{color:var(--positive)}
-
-/* ---------- coverage ---------- */
-.coverage{display:grid;gap:1px;background:var(--line);border:1px solid var(--line)}
-@media (min-width:620px){.coverage{grid-template-columns:repeat(2,minmax(0,1fr))}}
-@media (min-width:980px){.coverage{grid-template-columns:repeat(3,minmax(0,1fr))}}
-.cov{background:var(--surface);padding:14px 16px;min-width:0}
-.cov-name{font-family:var(--display);font-variation-settings:'wdth' 92,'wght' 660;font-size:.92rem}
-.cov-desc{
-  font-family:var(--mono);font-size:.62rem;letter-spacing:.05em;color:var(--muted);
-  margin-top:6px;line-height:1.7;text-transform:uppercase;
-}
-
-/* ---------- coverage cards as resume downloads ---------- */
-a.cov{
-  display:flex;flex-direction:column;gap:0;text-decoration:none;color:inherit;
-}
-a.cov:hover{background:var(--surface-2)}
-a.cov:hover .cov-name{color:var(--accent)}
-.cov-dl{
-  font-family:var(--mono);font-size:.58rem;letter-spacing:.1em;text-transform:uppercase;
-  color:var(--accent);margin-top:9px;
-}
-.resume-all{
-  margin-top:18px;display:flex;align-items:center;gap:16px;flex-wrap:wrap;
-  font-family:var(--mono);font-size:.66rem;letter-spacing:.06em;
-  text-transform:uppercase;color:var(--muted);
-}
-
-/* ---------- contact ---------- */
-.contact-grid{display:grid;gap:1px;background:var(--line);border:1px solid var(--line)}
-@media (min-width:720px){.contact-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
-.cx{background:var(--surface);padding:18px 20px;min-width:0;display:flex;flex-direction:column;gap:10px}
-.cx-label{font-family:var(--mono);font-size:.63rem;letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
-.cx-value{
-  font-family:var(--mono);font-size:.84rem;word-break:break-all;
-  color:var(--ink);font-variant-numeric:tabular-nums;
-}
-.cx-value a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--accent)}
-.copy{
-  font-family:var(--mono);font-size:.62rem;letter-spacing:.09em;text-transform:uppercase;
-  background:transparent;color:var(--accent);border:1px solid var(--line);
-  padding:5px 9px;cursor:pointer;align-self:flex-start;margin-top:auto;
-}
-.copy:hover{border-color:var(--accent)}
-.copy[data-done="1"]{color:var(--positive);border-color:var(--positive)}
-
-footer{
-  border-top:1px solid var(--line);padding-block:26px;
-  font-family:var(--mono);font-size:.64rem;letter-spacing:.06em;
-  text-transform:uppercase;color:var(--muted);line-height:1.9;
-}
-@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
-</style>
-
 </head>
 <body>
-<header class="topbar">
-  <div class="band-inner band-top">
-    <div class="brand">
-      <span class="brand-name">Ayush Yadav</span>
-      <span class="brand-role">Risk · Valuation · Investment Banking</span>
-    </div>
-    <div class="facts">
-      <span class="fact">Gurugram, IN</span>
-      <span class="fact">FRM Part I · GARP</span>
-      <span class="fact">B.Tech CSE · NIT KKR</span>
-    </div>
-    <button type="button" class="theme-btn" id="th-toggle">
-      <span class="glyph" id="th-glyph" aria-hidden="true">◐</span><span id="th-label">Auto</span>
-    </button>
-  </div>
-  <div class="band-nav">
-    <nav class="band-inner" aria-label="Sections">
-      <a href="#about">About</a>
-      <a href="#practice">Practice</a>
-      <a href="#experience">Experience</a>
-      <a href="#ambak">Case study</a>
-      <a href="#signals">Signals</a>
-      <a href="#framework">Framework</a>
-      <a href="#work">Work</a>
-      <a href="#notes">Notes</a>
-      <a href="#ventures">Ventures</a>
-      <a href="#credentials">Credentials</a>
-      <a href="#resumes">Resumes</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </div>
-</header>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="w"><a class="name" href="#main">Ayush Yadav</a>
+<nav aria-label="Sections"><a href="#experience">Experience</a><a href="#cases">Case studies</a><a href="#writing">Writing</a><a href="#credentials">Credentials</a><a href="#contact">Contact</a></nav>
+<a class="btn" href="resume/Ayush-Yadav-Resume.pdf" download>Resume</a></div></header>
+<main id="main">
+<div class="hero"><div class="w"><div>
+<h1>Financial analyst for deals, research and data</h1>
+<p>I value companies, read the filings behind them and build the analysis in Excel, SQL, Python and Power BI. My background is investment banking and equity research, on top of a computer science degree.</p>
+<div class="acts"><a class="btn" href="resume/Ayush-Yadav-Resume.pdf" download>Download resume (PDF)</a><a href="mailto:ayyadav374@gmail.com">Email me</a><a href="https://www.linkedin.com/in/ayush-yadav-78b108258" target="_blank" rel="noopener">LinkedIn</a></div>
+</div><dl class="facts">
+<div><dt>Recent role</dt><dd>Financial Analyst, Investment Banking Division, BlueStock.in</dd></div>
+<div><dt>Certified</dt><dd>FRM Part I, FMVA, NISM Series XV, NISM AIF</dd></div>
+<div><dt>Degree</dt><dd>B.Tech CSE, NIT Kurukshetra</dd></div>
+<div><dt>Location</dt><dd>Gurugram, India</dd></div>
+<div><dt>Available</dt><dd>Immediately</dd></div>
+</dl></div></div>
+<div class="pick"><div class="w"><div class="box"><h2 id="pickh">Which role are you hiring for?</h2>
+<div role="tablist" aria-labelledby="pickh"><button role="tab" id="t-ba" aria-controls="p-ba" aria-selected="true" tabindex="0">Business analyst</button><button role="tab" id="t-da" aria-controls="p-da" aria-selected="false" tabindex="-1">Data analyst</button><button role="tab" id="t-ra" aria-controls="p-ra" aria-selected="false" tabindex="-1">Research analyst</button><button role="tab" id="t-fa" aria-controls="p-fa" aria-selected="false" tabindex="-1">Financial analyst</button><button role="tab" id="t-ib" aria-controls="p-ib" aria-selected="false" tabindex="-1">Investment banking</button></div><div role="tabpanel" id="p-ba" aria-labelledby="t-ba"><p class="rl">I take a loosely stated need, map the process behind it and define what the system or report has to do.</p><ul class="proof"><li><a href="#c-gold"><strong>Gold loan product design</strong><span>Borrower and staff journeys from appraisal to auction, in 13 clickable screens.</span></a></li><li><a href="#c-funnel"><strong>Lending lead funnel</strong><span>15 KPIs defined from a stakeholder brief, all 75 target figures reconciled.</span></a></li><li><a href="#experience"><strong>Reporting at BlueStock</strong><span>Monthly dashboards covering a watchlist of 20+ companies.</span></a></li></ul></div><div role="tabpanel" id="p-da" aria-labelledby="t-da" hidden><p class="rl">I clean the data first, check whether the odd result is real, and only then build the chart.</p><ul class="proof"><li><a href="#c-churn"><strong>Bank customer churn</strong><span>10,000 customers segmented in Python and scored in SQL, with an AUC of 0.80.</span></a></li><li><a href="#c-funnel"><strong>Lending lead funnel</strong><span>19,468 leads and 68,964 call logs cleaned in Power Query.</span></a></li><li><a href="#products"><strong>SharePicker</strong><span>Python and SQL equity screener used by 500+ people.</span></a></li></ul></div><div role="tabpanel" id="p-ra" aria-labelledby="t-ra" hidden><p class="rl">I read the footnotes, compare a company with its own history before its peers, and finish with a view.</p><ul class="proof"><li><a href="#c-jio"><strong>Jio Platforms DRHP</strong><span>Net leverage of 0.36x became 1.73x once deferred dues were included.</span></a></li><li><a href="#experience"><strong>12+ research reports</strong><span>Six sectors, written in the IIM Bangalore Associate Programme.</span></a></li><li><a href="#credentials"><strong>NISM Series XV</strong><span>Certified Research Analyst, alongside FMVA.</span></a></li></ul></div><div role="tabpanel" id="p-fa" aria-labelledby="t-fa" hidden><p class="rl">I build the three statements, tie the profit back to cash and explain what moved.</p><ul class="proof"><li><a href="#experience"><strong>Models at BlueStock</strong><span>Operating models, ratio benchmarking and MIS packs in the IB division.</span></a></li><li><a href="#c-property"><strong>Property acquisition</strong><span>60-month cash flow with debt cover, equity multiple and stress points.</span></a></li><li><a href="#credentials"><strong>FMVA</strong><span>Certified by the Corporate Finance Institute.</span></a></li></ul></div><div role="tabpanel" id="p-ib" aria-labelledby="t-ib" hidden><p class="rl">I value the target, find what could break the case and write it up for the deal team.</p><ul class="proof"><li><a href="#experience"><strong>6+ live mandates</strong><span>DCF, trading comparables and precedent transactions at BlueStock.</span></a></li><li><a href="#experience"><strong>A 14% valuation gap</strong><span>Found by normalising peer multiples, and it reframed the pricing discussion.</span></a></li><li><a href="#c-property"><strong>Property acquisition</strong><span>43.6% levered IRR, with the exit cap rate that would break it.</span></a></li></ul></div></div></div></div>
 
-<div class="shell">
-  <main class="main">
+<section class="s" id="experience"><div class="w"><h2>Experience</h2><div class="jobs">
+<div class="job"><div><div class="when">Aug 2025 to Dec 2026</div><div class="org">BlueStock.in, Gurugram</div></div><div><h3>Financial Analyst, Investment Banking Division</h3><ul>
+<li>Built five-year DCF, trading comparables and precedent transaction models across 6+ live mandates, against 8 to 12 listed peers on 20+ ratios.</li>
+<li>Found a valuation gap of about 14% on one target by normalising peer multiples, which reframed the pricing discussion.</li>
+<li>Reviewed revenue quality, working capital, related-party transactions and promoter pledges, and wrote red-flag memos for senior review.</li>
+<li>Assessed credit and liquidity risk, and tested deal assumptions under base, upside and downside cases.</li>
+<li>Kept Excel and Power BI dashboards on concentration, leverage and valuation multiples for a watchlist of 20+ companies.</li>
+</ul></div></div>
+<div class="job"><div><div class="when">May 2024 to Sep 2024</div><div class="org">IIM Bangalore, remote</div></div><div><h3>Finance Research Intern, Associate Programme</h3><ul>
+<li>Wrote 12+ equity research reports across 6+ sectors, each ending in an investment view.</li>
+<li>Tracked five years of early-warning signals, including margin compression, rising receivables and cash flow falling behind profit.</li>
+<li>Standardised filings and earnings call data into reusable comparison templates.</li>
+</ul></div></div>
+<div class="job"><div><div class="when">May 2023 to Jul 2023</div><div class="org">A Digital Blogger, Mohali</div></div><div><h3>Finance Executive</h3><ul>
+<li>Supported financial compliance and the procure-to-pay cycle, checking vendor records and payments.</li>
+<li>Tracked receivables, payables and expenses, reconciled ledgers and prepared monthly summaries.</li>
+</ul></div></div>
+</div></div></section>
 
-    <section class="hero">
-      <h1>Risk-first<br>finance<br>analyst</h1>
-      <p class="hero-role">Risk · Valuation · Investment Banking</p>
-      <p class="hero-pitch">I price businesses and then argue with the price. <b>FRM Part I (GARP)</b> and a computer-science degree, applied to three-statement models, DCF and comps on live mandates — and to the downside case that sits underneath them. Where the analysis repeats, I write the Python, SQL or Power BI that does it the same way every month.</p>
-      <p class="hero-where">Gurugram, Haryana, India · Open to risk, equity research, private markets &amp; wealth roles</p>
+<section class="band" id="cases"><div class="w"><h2>Case studies</h2><p class="intro">Independent projects and hiring case studies. In each one, a second look at the numbers changed the answer or set its limits.</p><article class="case" id="c-jio"><div><h3>The leverage number in the footnote</h3><p class="tools">Research, Excel</p><p>The Jio Platforms draft prospectus quotes net leverage of 0.36x in its strengths, KPIs and management discussion. A footnote explains that ₹1,04,514 crore of deferred spectrum dues is left out. With it included, net debt is ₹1,32,093 crore and leverage is 1.73x.</p><p>I found it with a 117-checkpoint workbook I built for reading offer documents. It covers nine areas, from issue structure to related parties, and starts with a 12-point screen.</p></div><figure class="bars"><figcaption>Net leverage, times</figcaption><div class="bar"><span>As quoted</span><i style="--w:21%"></i><b>0.36x</b></div><div class="bar"><span>Dues included</span><i style="--w:100%" class=hi></i><b>1.73x</b></div></figure></article><article class="case" id="c-churn"><div><h3>Where a bank was losing its customers</h3><p class="tools">Python, SQL</p><p>I segmented 10,000 bank customers and found that single-product customers aged 42 and over were a small group carrying a very large share of the loss. Inactive customers left at 26.9%, against 14.3% for active ones. Holding a credit card made almost no difference.</p><p>The output was a SQL risk score that ranks customers for retention (AUC 0.80) and an A/B test design to measure whether the offer works.</p></div><figure class="bars"><figcaption>Single-product customers aged 42 and over</figcaption><div class="bar"><span>Share of base</span><i style="--w:41%"></i><b>18%</b></div><div class="bar"><span>Share of lost revenue</span><i style="--w:100%" class=hi></i><b>44%</b></div></figure></article><article class="case" id="c-funnel"><div><h3>The expensive-looking channel was cheaper</h3><p class="tools">Power BI, SQL</p><p>In a lending lead funnel, only 5.0% of Meta leads qualified against 12.2% of Google leads, so moving budget to Google looked obvious. Carried through to disbursal, Meta was the cheaper channel.</p><p>Most of the work was in the data: 19,468 leads and 68,964 call logs with duplicates, orphan calls and inconsistent source names. I also dropped a false alarm of 997 leads that seemed to qualify before they existed. It was a date stored without a time.</p></div><figure class="bars"><figcaption>Cost per loan disbursed</figcaption><div class="bar"><span>Google</span><i style="--w:100%"></i><b>₹75,007</b></div><div class="bar"><span>Meta</span><i style="--w:74%" class=hi></i><b>₹55,378</b></div></figure></article><article class="case" id="c-property"><div><h3>How wrong the exit can go before the deal fails</h3><p class="tools">Excel</p><p>A lease-by-lease model of a $5.0M, 56,000 sq ft commercial building over 60 months, with 75% debt. The base case returned a 43.6% levered IRR and a 4.60x equity multiple.</p><p>The more useful answers were the limits. The exit cap rate has to rise from 7.5% to about 14.4% before the return falls to the hurdle, and about $7.5M is the most a buyer could pay and still meet it.</p></div><figure class="bars"><figcaption>Return on equity</figcaption><div class="bar"><span>Hurdle</span><i style="--w:34%"></i><b>15%</b></div><div class="bar"><span>Levered IRR</span><i style="--w:100%" class=hi></i><b>43.6%</b></div></figure></article><article class="case" id="c-gold"><div><h3>Designing a gold loan from appraisal to auction</h3><p class="tools">Figma, product rules</p><p>A gold loan changes risk every day, because the collateral does. I designed the full journey for borrowers and branch staff in 13 clickable screens: appraisal, offer, disbursal, top-up, partial release, renewal, margin call, notice and auction.</p><p>The overdue and auction stages got the same depth as onboarding, with the valuation rules, assumptions and trade-offs written down beside them.</p></div><figure class="bars"><figcaption>Worked example, ₹ lakh</figcaption><div class="bar"><span>Gold value</span><i style="--w:100%"></i><b>4.36</b></div><div class="bar"><span>Maximum loan</span><i style="--w:80%" class=hi></i><b>3.49</b></div></figure></article></div></section>
 
-      <div class="stats">
-        <div class="stat">
-          <div class="stat-fig">Part I</div>
-          <div class="stat-label">FRM cleared, GARP<br>Part II in preparation</div>
-        </div>
-        <div class="stat">
-          <div class="stat-fig num">6+</div>
-          <div class="stat-label">Live mandates<br>IB division</div>
-        </div>
-        <div class="stat">
-          <div class="stat-fig num">12+</div>
-          <div class="stat-label">Research reports<br>institutional format</div>
-        </div>
-        <div class="stat">
-          <div class="stat-fig num">2,500+</div>
-          <div class="stat-label">Users on two<br>shipped products</div>
-        </div>
-      </div>
-    </section>
+<section class="s" id="writing"><div class="w"><h2>Writing on markets and filings</h2><p class="intro">Selected posts from my LinkedIn. They are my own reading of public documents, not investment advice.</p><ul class="posts"><li><a href="https://www.linkedin.com/feed/update/urn:li:activity:7523637570258337792/" target="_blank" rel="noopener"><time>4 Nov 2026</time><span class="pt">India's liquor market is splitting in two</span><span class="pd">Premium volumes are growing while popular segments shrink. How much of that is people trading up, and how much is companies pushing higher-margin brands.</span></a></li><li><a href="https://www.linkedin.com/feed/update/urn:li:activity:7515771716812591104/" target="_blank" rel="noopener"><time>13 Oct 2026</time><span class="pt">The leverage footnote in the Jio Platforms DRHP</span><span class="pd">The offer document leads with net leverage of 0.36x. The footnote leaves out deferred spectrum dues, and adding them back gives 1.73x.</span></a></li><li><a href="https://www.linkedin.com/feed/update/urn:li:activity:7514323513004994561/" target="_blank" rel="noopener"><time>9 Oct 2026</time><span class="pt">Ola Electric: the promoter pledge came back</span><span class="pd">What a fresh pledge of 20 crore shares says about cash generation, months after the earlier pledges were cleared.</span></a></li><li><a href="https://www.linkedin.com/feed/update/urn:li:activity:7513961035142275072/" target="_blank" rel="noopener"><time>8 Oct 2026</time><span class="pt">Sovereign Gold Bonds were an unhedged short on gold</span><span class="pd">The risk was correctly identified, but nobody put a number next to it. One tranche ended up costing about 25% a year.</span></a></li><li><a href="https://www.linkedin.com/feed/update/urn:li:activity:7513589498203717633/" target="_blank" rel="noopener"><time>7 Oct 2026</time><span class="pt">RBI hiked, but the stance is the real story</span><span class="pd">The last time the RBI said calibrated tightening, in 2018, no hike came with it. This time one did.</span></a></li><li><a href="https://www.linkedin.com/feed/update/urn:li:activity:7510206507452624896/" target="_blank" rel="noopener"><time>28 Sep 2026</time><span class="pt">Runwal Enterprises IPO: reading past the price band</span><span class="pd">A P/E of 18x looks cheap against peers near 39x. About 64% of the developable area had not started construction.</span></a></li></ul><a href="https://www.linkedin.com/in/ayush-yadav-78b108258/recent-activity/all/" target="_blank" rel="noopener">See all posts on LinkedIn</a></div></section>
 
-    <section id="about">
-      <span class="eyebrow">About</span>
-      <h2>Engineer first, risk analyst by choice</h2>
-      <div class="about">
-        <div class="about-prose">
-          <p class="about-lead">I came into finance from computer science, and that order matters. I learned to build systems before I learned to value businesses, so I tend to ask what breaks a model before I ask what it is worth.</p>
+<section class="s" id="products"><div class="w"><h2>Products and ventures</h2><div class="duo">
+<div><h3>SharePicker</h3><p>An equity screener that scores companies on valuation, profitability, growth and leverage. Built in Python and SQL, and used by 500+ people.</p></div>
+<div><h3>FinSight</h3><p>A personal finance application for budgets, savings goals and portfolio exposure. Built in Java, with 2,000+ downloads.</p></div>
+<div><h3>Safe Horizon</h3><p>A risk advisory practice I am building for small and growing businesses: risk assessment, control review and company due diligence.</p></div>
+<div><h3>SME Consulting LLP</h3><p>An advisory practice for small businesses that I am co-founding, focused on due diligence, business viability and risk.</p></div>
+</div></div></section>
 
-          <p>At NIT Kurukshetra I read probability, statistics, linear algebra and numerical methods alongside data structures — and spent the spare hours shipping two products rather than only studying. <b>SharePicker</b>, an equity screener, and <b>FinSight</b>, a personal finance and portfolio app, reached about 2,500 users between them. Writing the data pipelines behind them is why I now trust a number only once I know how it was assembled.</p>
-
-          <p>The finance side started with equity research — 12+ institutional-style reports through the IIM Bangalore Associate Programme, each one forced through the same seven steps and each one ending with a view I had to defend. It continued in an investment banking division, where the models stopped being an exercise: three-statement forecasts, DCF and comps on live mandates, with real diligence underneath them — revenue quality, working capital, related-party flows, promoter pledges.</p>
-
-          <p>Somewhere in that, the risk half became the part I actually enjoy. <b>FRM Part I (GARP) is cleared and Part II is in preparation</b>, because the question I keep returning to is not what a business is worth on the base case, but what it is worth when two assumptions go wrong at once. A valuation without that is a guess with decimal places.</p>
-
-          <p>Outside the desk I am building two things of my own: <b>Safe Horizon</b>, a risk advisory practice for small and growing enterprises, and an <b>SME consulting LLP</b> with my brother. Both exist because the companies that most need an honest risk opinion are the ones least likely to be sold one.</p>
-
-          <div class="vision">
-            <span class="vision-label">The long view</span>
-            <p>To build India's most trusted independent risk advisory firm — the one people call when they want the real answer, not the comfortable one.</p>
-          </div>
-        </div>
-
-        <aside class="about-side">
-          <div class="side-row">
-            <div class="side-label">Education</div>
-            <div class="side-value">B.Tech, Computer Science &amp; Engineering</div>
-            <div class="side-note">NIT Kurukshetra · 2022 – 2026<br>CGPA 8.2 / 10</div>
-          </div>
-          <div class="side-row">
-            <div class="side-label">Coursework that carried over</div>
-            <div class="side-note" style="margin-top:8px">Probability &amp; statistics · Linear algebra · Numerical methods · Optimisation · Data structures · Database systems</div>
-          </div>
-          <div class="side-row">
-            <div class="side-label">Risk qualification</div>
-            <div class="side-value">FRM — Part I cleared</div>
-            <div class="side-note">GARP · Part II in preparation<br>Quantitative analysis · Markets &amp; products · Valuation &amp; risk models</div>
-          </div>
-          <div class="side-row">
-            <div class="side-label">Also certified</div>
-            <div class="side-note" style="margin-top:8px">FMVA (CFI) · Bloomberg Market Concepts · NISM Series XV prep · J.P. Morgan IB virtual programme · Equity Research Cohort, The Valuation School</div>
-          </div>
-          <div class="side-row">
-            <div class="side-label">Based in</div>
-            <div class="side-value">Gurugram, Haryana</div>
-            <div class="side-note">English · Hindi</div>
-          </div>
-          <div class="side-row">
-            <div class="side-label">Looking for</div>
-            <div class="side-value">Risk, equity research, private markets &amp; wealth</div>
-            <div class="side-note">Advisory enquiries also welcome</div>
-          </div>
-        </aside>
-      </div>
-    </section>
-
-    <section id="practice">
-      <span class="eyebrow">Practice</span>
-      <h2>Three things I am actually hired for</h2>
-      <p class="lede">The engineering half is not decoration. It is why the risk work scales past one spreadsheet and one analyst.</p>
-      <div class="tracks">
-        <div class="track">
-          <h3>Risk</h3>
-          <ul>
-            <li>Credit, liquidity and market risk assessment</li>
-            <li>VaR — historical, parametric and Monte Carlo, with back-testing</li>
-            <li>Stress testing and scenario analysis (±10–20% driver shocks)</li>
-            <li>Risk registers, KRIs and periodic risk MIS</li>
-            <li>Concentration, look-through and exposure aggregation</li>
-          </ul>
-        </div>
-        <div class="track">
-          <h3>Valuation &amp; deals</h3>
-          <ul>
-            <li>Three-statement operating models and forecasts</li>
-            <li>DCF, trading comps, precedent transactions</li>
-            <li>EV/EBITDA, P/E, P/B, PEG against own history and peer set</li>
-            <li>Sensitivity and scenario tables to a fair-value range</li>
-            <li>Investment memos, information memoranda, pitch material</li>
-          </ul>
-        </div>
-        <div class="track">
-          <h3>Analytics</h3>
-          <ul>
-            <li>Python — pandas, NumPy; data pipelines and automation</li>
-            <li>SQL for funnel, cohort and reconciliation queries</li>
-            <li>Power BI and advanced Excel — Power Query, pivots, XLOOKUP</li>
-            <li>Automated validation and exception reporting</li>
-            <li>Documented models with a traceable audit trail</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <section id="experience">
-      <span class="eyebrow">Experience</span>
-      <h2>Where the work was done</h2>
-      <div class="roles">
-
-        <article class="role">
-          <div class="role-when">Aug 2025 — Present</div>
-          <div class="role-body">
-            <div class="role-title">Financial Analyst, Investment Banking Division</div>
-            <div class="role-org">BlueStock.in · Gurugram</div>
-            <ul>
-              <li><b>Risk on live deals.</b> Identify, assess and report credit and liquidity risk across mandates through leverage, interest coverage, liquidity and cash-flow analysis; stress-test deal assumptions under base, upside and downside cases.</li>
-              <li><b>Valuation.</b> Build risk-adjusted models — five-year DCF, comparable companies and precedent transactions — and benchmark targets against 8–12 listed peers across 20+ ratios.</li>
-              <li><b>Diligence.</b> Revenue-quality and working-capital reviews, related-party transaction analysis, promoter shareholding and pledge checks, written up as red-flag memoranda for senior review.</li>
-              <li><b>Portfolio monitoring.</b> Maintain consolidated Excel and Power BI dashboards tracking position-level concentration, sector weights, leverage and valuation-multiple drift across a 20+ company watchlist on a monthly cycle.</li>
-              <li><b>A number that moved a conversation.</b> Identified a c.14% valuation gap on a target through peer-multiple normalisation and margin bridging, which reframed the pricing discussion.</li>
-              <li><b>Deliverables.</b> Investment memoranda, risk memos, pitch decks and MIS packs stating assumptions, risks and mitigants — with the supporting data room and audit trail for each mandate.</li>
-            </ul>
-          </div>
-        </article>
-
-        <article class="role">
-          <div class="role-when">May 2024 — Sept 2024</div>
-          <div class="role-body">
-            <div class="role-title">Finance Research Intern — Associate Programme</div>
-            <div class="role-org">IIM Bangalore · Remote</div>
-            <ul>
-              <li>Authored 12+ institutional-style equity research reports across 6+ sectors, each covering business model and moat, sector outlook, financials, management quality, valuation and a dedicated key-risks section.</li>
-              <li>Tracked early-warning signals on five years of financial data — margin compression, receivable build-up, promoter pledging, OCF versus PAT gap.</li>
-              <li>Built relative valuation sets on P/E, P/B and EV/EBITDA, benchmarking each name against its own historical range before its peer group.</li>
-              <li>Read chairman's letters, promoter holding trends and related-party disclosures to test whether stated guidance matched delivery.</li>
-              <li>Standardised financial data from annual reports, exchange filings and earnings-call transcripts into reusable comparison and screening templates.</li>
-            </ul>
-          </div>
-        </article>
-
-        <article class="role">
-          <div class="role-when">May 2023 — Jul 2023</div>
-          <div class="role-body">
-            <div class="role-title">Finance Executive</div>
-            <div class="role-org">A Digital Blogger · Mohali</div>
-            <ul>
-              <li>Ran monthly P&amp;L variance analysis across 10+ cost and revenue heads and flagged overruns and savings opportunities to management.</li>
-              <li>Maintained weekly receivables and cash-flow trackers to surface collection delays early.</li>
-              <li>Handled ledger reconciliations, vendor and receivable ageing, and month-end MIS reporting.</li>
-              <li>Rebuilt recurring reconciliation workbooks into standardised templates, cutting month-end preparation time.</li>
-            </ul>
-          </div>
-        </article>
-
-      </div>
-    </section>
-
-    <section id="ambak">
-      <span class="eyebrow">Case study</span>
-      <h2>A funnel dashboard, and the seven things wrong with the data under it</h2>
-      <p class="lede">A lending lead-funnel build in Power BI. The dashboard was the deliverable; the data quality work was the job.</p>
-
-      <div class="case">
-        <div class="case-head">
-          <h3>Customer Direct lead funnel — Power BI</h3>
-          <p class="case-sub">19,468 leads · 68,964 call logs · 7 tables · 15 KPIs across 5 comparison columns</p>
-        </div>
-
-        <div class="case-grid">
-          <div class="case-cell">
-            <h4>What the raw data did wrong</h4>
-            <ul class="fixlist">
-              <li><code>76 dupes</code><span>Exact duplicate lead rows broke the 1:many relationship to call logs. De-duplicated on lead_id.</span></li>
-              <li><code>1,012 rows</code><span>Inbound calls mixed in with outbound dials. Inbound connect 100% of the time, so they inflated connectivity. Filtered out.</span></li>
-              <li><code>45 orphans</code><span>Calls referencing lead_ids absent from the leads sheet. Inner-joined.</span></li>
-              <li><code>"0"</code><span>Used as the placeholder for "no UTM" on 7,600+ non-paid leads — it reads as a campaign named zero and sorts to the top of every slicer. Mapped to "(none)".</span></li>
-              <li><code>case drift</code><span>"GoogleAds" and "google", "CPC" and "cpc" — one real source appearing twice in every slicer. Normalised.</span></li>
-              <li><code>894 leads</code><span>Assigned to a "demo agent". Flagged rather than deleted: the target lead count includes them.</span></li>
-              <li><code>date col</code><span>Ad spend dates arrived in whatever format the platform exported. Parsed defensively across four layouts so a re-export cannot silently break the relationship.</span></li>
-            </ul>
-            <p style="margin-top:14px"><b>All fixes sit in Power Query</b>, so the model reads the original workbook untouched and re-cleans on every refresh. The same rules are mirrored in SQL.</p>
-          </div>
-
-          <div class="case-cell">
-            <h4>The false positive I did not ship</h4>
-            <p>A naive comparison flags <b>997 leads as qualified before they were created</b>. They were not. <span class="inline-code">qualified_date</span> is date-only and stored at midnight; <span class="inline-code">created_at</span> is a full timestamp, so a lead created at 19:46 and qualified the same day tests as earlier. Compared at day level the genuine count is zero — there is no ordering fault in the funnel.</p>
-            <p>It is in the note because it is the kind of finding that costs a reviewer's trust if it ships.</p>
-
-            <h4 style="margin-top:22px">Insight 1 — cheap leads, cheaper disbursals</h4>
-            <p>Meta delivers leads at <b>₹254</b> against Google's <b>₹547</b>, but only 5.0% of Meta leads qualify versus 12.2% for Google. The instinct is to move budget to Google. Carried to the end of the funnel it reverses: cost per disbursal is <b>₹55,378</b> on Meta against <b>₹75,007</b> on Google. Meta was being judged at the top of the funnel, which is exactly where it looks worst.</p>
-
-            <h4 style="margin-top:22px">Insight 2 — the miss was operational</h4>
-            <p>Outbound dials run 600–930 a day, then fall to <b>214</b> and <b>243</b> on two consecutive days before recovering to 829 — a capacity outage against a weekday median of 642. That one event drives Leads Attempted down 5.7% and Total Attempts down 6.8% week on week, while lead supply was flat at +0.2% and connectivity improved. The red cells belonged to the dialler owner, not to marketing.</p>
-          </div>
-        </div>
-
-        <div class="case-foot">
-          <span class="check">✓</span> All 75 target cells reconciled for the test window &nbsp;·&nbsp; Delivered: Power Query M for 7 tables, full DAX measure library with relationship design, 3 tested SQL queries, build guide, validation file
-        </div>
-      </div>
-    </section>
-
-    <section id="signals">
-      <span class="eyebrow">Method</span>
-      <h2>The signals I check before I believe a model</h2>
-      <p class="lede">Every company report ends with a view. These are the things that get checked before the view is written, and the levels at which they start mattering.</p>
-      <div class="signals-wrap">
-        <table>
-          <thead>
-            <tr><th scope="col">Signal</th><th scope="col">Level</th><th scope="col">What it tends to mean</th></tr>
-          </thead>
-          <tbody>
-            <tr><td>Interest coverage</td><td class="thresh">&lt; 3.0x</td><td>Debt service is crowding out reinvestment; covenant headroom is thin</td></tr>
-            <tr><td>Debt / equity</td><td class="thresh">&gt; 2.0x</td><td>Equity cushion too small to absorb a bad cycle</td></tr>
-            <tr><td>OCF vs PAT</td><td class="thresh">gap widening</td><td>Profit is being reported faster than cash arrives — accrual quality question</td></tr>
-            <tr><td>Receivable days</td><td class="thresh">drift up</td><td>Revenue is being bought with credit; collection risk builds quietly</td></tr>
-            <tr><td>Gross margin</td><td class="thresh">vs peer set</td><td>Compression against peers separates pricing power from a sector-wide squeeze</td></tr>
-            <tr><td>ROCE</td><td class="thresh">&lt; 15%</td><td>Capital is being employed without clearing its own cost</td></tr>
-            <tr><td>Promoter pledge</td><td class="thresh">any increase</td><td>Promoter liquidity stress, and a forced-sale overhang on the stock</td></tr>
-            <tr><td>Promoter holding</td><td class="thresh">trending down</td><td>Skin in the game thinning — read alongside the stated reason</td></tr>
-            <tr><td>Related-party flow</td><td class="thresh">material</td><td>Value can leave the listed entity without ever showing as a loss</td></tr>
-            <tr><td>Delinquency flow</td><td class="thresh">DPD 30/60/90+</td><td>For a loan book, where stress is forming before it reaches GNPA</td></tr>
-            <tr><td>Multiple drift</td><td class="thresh">vs own range</td><td>Re-rating without an earnings reason is the part that mean-reverts</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
-
-    <section id="framework">
-      <span class="eyebrow">Framework</span>
-      <h2>Seven steps, same order, every company</h2>
-      <p class="lede">Built so a report can be repeated and checked by someone else. Applied to 12+ company reports across 6+ sectors.</p>
-      <div class="steps">
-        <div class="step"><div class="step-n">01</div><div class="step-name">Business</div><p>What problem it solves, who pays, and what stops a competitor copying it tomorrow</p></div>
-        <div class="step"><div class="step-n">02</div><div class="step-name">Sector</div><p>Size, growth, market-share split, drivers and the risks that sit above the company</p></div>
-        <div class="step"><div class="step-n">03</div><div class="step-name">Financials</div><p>Revenue trend, margin stack, debt, cash conversion, ROE and ROCE through the cycle</p></div>
-        <div class="step"><div class="step-n">04</div><div class="step-name">Management</div><p>Promoter holding, past promises against delivery, related-party transactions</p></div>
-        <div class="step"><div class="step-n">05</div><div class="step-name">Valuation</div><p>P/E, P/B, EV/EBITDA and PEG against own history first, peer group second</p></div>
-        <div class="step"><div class="step-n">06</div><div class="step-name">Risk</div><p>The top three things that could break the model, and the concentration behind them</p></div>
-        <div class="step"><div class="step-n">07</div><div class="step-name">Thesis</div><p>One page, one conclusion — strong, average or avoid, with the reasoning attached</p></div>
-        <div class="step step-last"><div class="step-n">Output</div><div class="step-name">Decision-ready</div><p>A view someone can act on or argue with, not a pile of collected information</p></div>
-      </div>
-    </section>
-
-    <section id="work">
-      <span class="eyebrow">Selected work</span>
-      <h2>Models and products</h2>
-      <div class="projects">
-        <article class="proj">
-          <div class="proj-top"><h3>Portfolio risk — VaR &amp; stress testing</h3><span class="chip">Python</span></div>
-          <p>Ten-stock portfolio on three years of daily data. Volatility, beta, correlation, historical and parametric VaR at 95% and 99%, and maximum drawdown — then stress-tested under four scenarios including the 2020 crash and a rate shock.</p>
-          <div class="proj-metric">Historical · Parametric · Monte Carlo, with back-testing</div>
-        </article>
-        <article class="proj">
-          <div class="proj-top"><h3>SharePicker</h3><span class="chip">Python · SQL</span></div>
-          <p>Multi-factor equity screener over large market datasets. Weighted scoring on valuation, profitability, growth and leverage, with filters on ROE, ROCE, debt/equity and sales growth, behind engineered data pipelines and rule-based filters.</p>
-          <div class="proj-metric">500+ users</div>
-        </article>
-        <article class="proj">
-          <div class="proj-top"><h3>FinSight</h3><span class="chip">Java</span></div>
-          <p>Personal finance and portfolio analytics app — expense categorisation, budgets, savings goals, and exposure concentration, volatility and drawdown metrics with scenario testing. Shipped end to end: architecture, data handling, testing, release.</p>
-          <div class="proj-metric">2,000+ downloads · 4.5 rating</div>
-        </article>
-        <article class="proj">
-          <div class="proj-top"><h3>Lending &amp; mortgage portfolio review</h3><span class="chip">Excel</span></div>
-          <p>KPI tracker for a loan book: disbursement volume, turnaround time, delinquency buckets at DPD 30/60/90+, LTV and prepayment trends, with a monthly management summary. Mapped the full mortgage lifecycle and marked the control checkpoint at each stage.</p>
-          <div class="proj-metric">Origination → underwriting → servicing → collections</div>
-        </article>
-      </div>
-    </section>
-
-    <section id="notes">
-      <span class="eyebrow">Notes</span>
-      <h2>What I write about</h2>
-      <p class="lede">Short pieces from the work itself — a number that behaved unexpectedly, a signal worth checking, a conclusion that reversed when carried one step further.</p>
-      <div class="notes">
-
-        <article class="note">
-          <span class="note-tag">Funnel economics</span>
-          <h3>Cheap leads are not cheap disbursals</h3>
-          <p>A lending channel delivering leads at ₹254 looked low-intent next to one at ₹547 — qualification of 5.0% against 12.2%. Budget was about to move. Carried to disbursal, cost per funded loan was ₹55,378 against ₹75,007, and the ranking flipped.</p>
-          <p class="note-take">The channel was being judged at the stage where it looks worst. Pick the metric at the end of the funnel, not the top.</p>
-        </article>
-
-        <article class="note">
-          <span class="note-tag">Accrual quality</span>
-          <h3>When profit arrives faster than cash</h3>
-          <p>The OCF-versus-PAT gap is the first thing I check on a growth story. Profit can be reported on revenue that has not been collected, and the gap widens quietly for several quarters before receivable days make it obvious.</p>
-          <p class="note-take">A company generating more cash than it reports as profit is the healthy version of this. The reverse deserves a sentence in every report.</p>
-        </article>
-
-        <article class="note">
-          <span class="note-tag">Valuation</span>
-          <h3>A 14% gap hiding in the peer set</h3>
-          <p>Peer multiples are rarely comparable as published. Normalising the peer set and bridging margin differences moved implied value on a target by roughly 14% — enough to change the pricing conversation rather than confirm it.</p>
-          <p class="note-take">A ratio means nothing in isolation. Compare against the company's own history first, the peer group second.</p>
-        </article>
-
-        <article class="note">
-          <span class="note-tag">Data discipline</span>
-          <h3>The finding I deleted before shipping</h3>
-          <p>997 records appeared to be qualified before they existed. The cause was a date-only column stored at midnight against a full timestamp — compared at day level, the genuine count was zero.</p>
-          <p class="note-take">A false positive that reaches a reviewer costs more trust than a missed one. Test the data model before you report the anomaly.</p>
-        </article>
-
-        <div class="note-cta">
-          <p>I post these as I go, along with daily index, sector and macro notes — RBI policy, FPI flows, earnings and deal activity, with a record of calls against outcomes.</p>
-          <a class="btn" href="https://www.linkedin.com/in/ayush-yadav-78b108258" target="_blank" rel="noopener">Follow on LinkedIn</a>
-        </div>
-
-      </div>
-    </section>
-
-    <section id="ventures">
-      <span class="eyebrow">Ventures</span>
-      <h2>Built, not just analysed</h2>
-      <div class="ventures">
-        <div class="venture">
-          <h3>Safe Horizon</h3>
-          <div class="role-org">Founder · Risk advisory</div>
-          <p>A risk advisory practice for small and growing enterprises: risk assessment, internal control review, risk registers and governance support, plus company-level due diligence on ownership structures, related-party relationships and counterparty risk. I own the service model, the pricing, the operating budget and the assessment methodology. The long-term aim is India's most trusted independent risk advisory firm.</p>
-        </div>
-        <div class="venture">
-          <h3>SME Consulting LLP</h3>
-          <div class="role-org">Co-founder</div>
-          <p>Advisory practice delivering business research, financial structuring, compliance readiness, management reporting discipline and lender-facing documentation to small and mid-sized businesses — working directly with owners and operating teams rather than through a deck.</p>
-        </div>
-      </div>
-    </section>
-
-    <section id="credentials">
-      <span class="eyebrow">Credentials</span>
-      <h2>Education &amp; certifications</h2>
-      <div class="creds">
-        <div class="cred">
-          <div class="cred-name">B.Tech, Computer Science &amp; Engineering</div>
-          <div class="cred-meta">National Institute of Technology, Kurukshetra<br>2022 – 2026 · CGPA 8.2 / 10<br>Probability &amp; statistics, linear algebra, numerical methods, DSA</div>
-        </div>
-        <div class="cred">
-          <div class="cred-name">Financial Risk Manager (FRM), GARP</div>
-          <div class="cred-meta"><span class="cred-status">Part I cleared</span> · Part II in preparation<br>Quantitative analysis, financial markets &amp; products, valuation &amp; risk models</div>
-        </div>
-        <div class="cred">
-          <div class="cred-name">Financial Modeling &amp; Valuation Analyst (FMVA)</div>
-          <div class="cred-meta">Corporate Finance Institute<br>Three-statement modelling, DCF, comparable company analysis</div>
-        </div>
-        <div class="cred">
-          <div class="cred-name">Bloomberg Market Concepts</div>
-          <div class="cred-meta">Bloomberg<br>Economic indicators, currencies, fixed income, equities</div>
-        </div>
-        <div class="cred">
-          <div class="cred-name">NISM Series XV — Research Analyst</div>
-          <div class="cred-meta">Certification preparation completed</div>
-        </div>
-        <div class="cred">
-          <div class="cred-name">J.P. Morgan Investment Banking</div>
-          <div class="cred-meta">Virtual experience programme, Forage<br>Plus Equity Research Cohort, The Valuation School</div>
-        </div>
-      </div>
-    </section>
-
-    <section id="resumes">
-      <span class="eyebrow">Resumes</span>
-      <h2>Pick the track, take the resume</h2>
-      <p class="lede">One resume per track, each written for that desk rather than trimmed from a general one. Click to download.</p>
-      <div class="coverage">
-        <a class="cov" href="resumes/ayush-yadav-risk-management.pdf" download><span class="cov-name">Risk management</span><span class="cov-desc">Investment &amp; portfolio risk</span><span class="cov-dl">PDF ↓</span></a>
-        <a class="cov" href="resumes/ayush-yadav-investment-banking.pdf" download><span class="cov-name">Investment banking</span><span class="cov-desc">Modelling · valuation · pitch</span><span class="cov-dl">PDF ↓</span></a>
-        <a class="cov" href="resumes/ayush-yadav-pe-deal-team.pdf" download><span class="cov-name">Private equity deal team</span><span class="cov-desc">Origination · diligence · monitoring</span><span class="cov-dl">PDF ↓</span></a>
-        <a class="cov" href="resumes/ayush-yadav-private-markets-research.pdf" download><span class="cov-name">Private markets research</span><span class="cov-desc">Ownership · M&amp;A · company intelligence</span><span class="cov-dl">PDF ↓</span></a>
-        <a class="cov" href="resumes/ayush-yadav-family-office.pdf" download><span class="cov-name">Family office</span><span class="cov-desc">Portfolio monitoring &amp; governance</span><span class="cov-dl">PDF ↓</span></a>
-        <a class="cov" href="resumes/ayush-yadav-equity-derivatives-valuation.pdf" download><span class="cov-name">Equity derivatives valuation</span><span class="cov-desc">Product control · P&amp;L attribution</span><span class="cov-dl">PDF ↓</span></a>
-        <a class="cov" href="resumes/ayush-yadav-credit-policy.pdf" download><span class="cov-name">Credit policy</span><span class="cov-desc">Portfolio strategy · risk analytics</span><span class="cov-dl">PDF ↓</span></a>
-        <a class="cov" href="resumes/ayush-yadav-internal-audit.pdf" download><span class="cov-name">Internal audit</span><span class="cov-desc">FS risk &amp; compliance</span><span class="cov-dl">PDF ↓</span></a>
-        <a class="cov" href="resumes/ayush-yadav-fpa.pdf" download><span class="cov-name">FP&amp;A</span><span class="cov-desc">Budgeting · forecasting · MIS</span><span class="cov-dl">PDF ↓</span></a>
-        <a class="cov" href="resumes/ayush-yadav-strategy-execution.pdf" download><span class="cov-name">Strategy &amp; execution</span><span class="cov-desc">Lending &amp; mortgage analytics</span><span class="cov-dl">PDF ↓</span></a>
-        <a class="cov" href="resumes/ayush-yadav-market-intelligence.pdf" download><span class="cov-name">Market intelligence</span><span class="cov-desc">TAM · competitive intelligence</span><span class="cov-dl">PDF ↓</span></a>
-        <a class="cov" href="resumes/ayush-yadav-business-analyst.pdf" download><span class="cov-name">Business analyst</span><span class="cov-desc">Capital markets delivery</span><span class="cov-dl">PDF ↓</span></a>
-        <a class="cov" href="resumes/ayush-yadav-business-data-analyst.pdf" download><span class="cov-name">Business data analyst</span><span class="cov-desc">KPI dashboards · business cases</span><span class="cov-dl">PDF ↓</span></a>
-        <a class="cov" href="resumes/ayush-yadav-business-systems-analysis.pdf" download><span class="cov-name">Business systems analysis</span><span class="cov-desc">Requirements · data · fintech product</span><span class="cov-dl">PDF ↓</span></a>
-        <a class="cov" href="resumes/ayush-yadav-market-research.pdf" download><span class="cov-name">Market research</span><span class="cov-desc">Insights &amp; reporting</span><span class="cov-dl">PDF ↓</span></a>
-        <a class="cov" href="resumes/ayush-yadav-research-client-analytics.pdf" download><span class="cov-name">Research &amp; client analytics</span><span class="cov-desc">MI · dashboards · pricing</span><span class="cov-dl">PDF ↓</span></a>
-      </div>
-      <p class="resume-all">16 role-specific versions · Last updated October 2026 · Ask if the mandate needs a different cut</p>
-    </section>
-
-    <section id="contact">
-      <span class="eyebrow">Contact</span>
-      <h2>Get in touch</h2>
-      <p class="lede">Open to roles in risk management, equity research, investment banking, private markets and wealth management. Advisory enquiries for Safe Horizon welcome too.</p>
-      <div class="contact-grid">
-        <div class="cx">
-          <div class="cx-label">Email</div>
-          <div class="cx-value" id="v-email">ayyadav374@gmail.com</div>
-          <button class="copy" id="c-email" type="button" data-target="v-email">Copy</button>
-        </div>
-        <div class="cx">
-          <div class="cx-label">Phone</div>
-          <div class="cx-value num" id="v-phone">+91 93061 39403</div>
-          <button class="copy" id="c-phone" type="button" data-target="v-phone">Copy</button>
-        </div>
-        <div class="cx">
-          <div class="cx-label">LinkedIn</div>
-          <div class="cx-value"><a href="https://www.linkedin.com/in/ayush-yadav-78b108258" target="_blank" rel="noopener">ayush-yadav-78b108258</a></div>
-          <button class="copy" id="c-li" type="button" data-target="v-li">Copy link</button>
-          <span hidden id="v-li">https://www.linkedin.com/in/ayush-yadav-78b108258</span>
-        </div>
-      </div>
-    </section>
-
-    <footer>
-      Ayush Yadav · Gurugram, Haryana, India<br>
-      Risk · Valuation · Investment Banking — FRM Part I (GARP), FMVA, B.Tech CSE (NIT Kurukshetra)
-    </footer>
-
-  </main>
-</div>
-
+<section class="s" id="credentials"><div class="w"><h2>Education and certifications</h2><div class="cred"><div><h3>B.Tech, Computer Science and Engineering</h3><p>National Institute of Technology, Kurukshetra<br>2022 to 2026, CGPA 8.2/10</p></div><dl>
+<div><dt>FRM Part I</dt><dd>GARP. Cleared, Part II candidate</dd></div>
+<div><dt>FMVA</dt><dd>Corporate Finance Institute</dd></div>
+<div><dt>NISM Series XV</dt><dd>Research Analyst</dd></div>
+<div><dt>NISM AIF</dt><dd>Alternative Investment Funds</dd></div>
+<div><dt>Bloomberg Market Concepts</dt><dd>Bloomberg</dd></div>
+<div><dt>Investment banking programme</dt><dd>J.P. Morgan virtual experience, Forage</dd></div>
+<div><dt>Equity Research Cohort</dt><dd>The Valuation School</dd></div>
+</dl></div></div></section>
+</main>
+<footer class="end" id="contact"><div class="w"><div class="g"><div><h2>Hiring an analyst?</h2><p>I am in Gurugram and can join immediately. The resume covers all five tracks in two pages.</p><a class="btn" href="resume/Ayush-Yadav-Resume.pdf" download>Download resume (PDF)</a></div>
+<ul class="copyable"><li><a href="mailto:ayyadav374@gmail.com">ayyadav374@gmail.com</a></li><li><a href="tel:+919306139403">+91 93061 39403</a></li><li><a href="https://www.linkedin.com/in/ayush-yadav-78b108258" target="_blank" rel="noopener">linkedin.com/in/ayush-yadav-78b108258</a></li></ul></div>
+<small>Ayush Yadav. Updated December 2026.</small></div></footer>
 <script>
-(function () {
-  /* ---- theme: one button cycling light → dark → auto ---- */
-  var KEY = "ay-theme";
-  var ORDER = ["light", "dark", "system"];
-  var FACE = { light: ["☀", "Light"], dark: ["☾", "Dark"], system: ["◐", "Auto"] };
-  var root = document.documentElement;
-  var btn = document.getElementById("th-toggle");
-  var glyph = document.getElementById("th-glyph");
-  var label = document.getElementById("th-label");
-  var mode = "system";
-
-  function paint() {
-    if (mode === "system") root.removeAttribute("data-theme");
-    else root.setAttribute("data-theme", mode);
-    glyph.textContent = FACE[mode][0];
-    label.textContent = FACE[mode][1];
-    var next = ORDER[(ORDER.indexOf(mode) + 1) % ORDER.length];
-    btn.setAttribute("aria-label", "Theme: " + FACE[mode][1] + ". Switch to " + FACE[next][1] + ".");
-    btn.setAttribute("title", "Switch to " + FACE[next][1]);
-  }
-
-  try {
-    var v = localStorage.getItem(KEY);
-    if (ORDER.indexOf(v) !== -1) mode = v;
-  } catch (e) {}
-  paint();
-
-  btn.addEventListener("click", function () {
-    mode = ORDER[(ORDER.indexOf(mode) + 1) % ORDER.length];
-    paint();
-    try { localStorage.setItem(KEY, mode); } catch (e) {}
-  });
-
-  /* ---- copy buttons ---- */
-  function flash(btn, text) {
-    var old = btn.textContent;
-    btn.textContent = text;
-    btn.dataset.done = "1";
-    setTimeout(function () { btn.textContent = old; delete btn.dataset.done; }, 1800);
-  }
-  function selectNode(node) {
-    try {
-      var r = document.createRange();
-      r.selectNodeContents(node);
-      var s = window.getSelection();
-      s.removeAllRanges();
-      s.addRange(r);
-      return true;
-    } catch (e) { return false; }
-  }
-  var copies = document.querySelectorAll(".copy");
-  for (var k = 0; k < copies.length; k++) {
-    copies[k].addEventListener("click", function () {
-      var btn = this;
-      var node = document.getElementById(btn.dataset.target);
-      if (!node) return;
-      var text = (node.textContent || "").trim();
-      function fallback() {
-        if (!node.hidden) { selectNode(node); flash(btn, "Select it"); }
-        else { flash(btn, text); }
-      }
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(text).then(function () { flash(btn, "Copied"); }, fallback);
-      } else {
-        fallback();
-      }
-    });
-  }
+(function(){var t=[].slice.call(document.querySelectorAll('[role=tab]'));
+function go(i,f){t.forEach(function(b,n){var on=n===i;b.setAttribute('aria-selected',on);b.tabIndex=on?0:-1;document.getElementById(b.getAttribute('aria-controls')).hidden=!on;});if(f)t[i].focus();}
+t.forEach(function(b,i){b.addEventListener('click',function(){go(i);});b.addEventListener('keydown',function(e){var n=e.key==='ArrowRight'?i+1:e.key==='ArrowLeft'?i-1:e.key==='Home'?0:e.key==='End'?t.length-1:null;if(n===null)return;e.preventDefault();go((n+t.length)%t.length,true);});});
 })();
 </script>
 </body>
