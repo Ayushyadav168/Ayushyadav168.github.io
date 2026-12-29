@@ -1,0 +1,39 @@
+name: LinkedIn post to portfolio
+on:
+  issues:
+    types: [opened]
+permissions:
+  contents: write
+  issues: write
+  pages: write
+concurrency:
+  group: linkedin-post
+jobs:
+  update:
+    # Anyone can open an issue on a public repo, so only the owner's issues are used.
+    if: github.event.issue.user.login == github.repository_owner && startsWith(github.event.issue.title, 'LinkedIn post')
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      ISSUE: ${{ github.event.issue.number }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Update the site
+        run: |
+          if ! python3 .github/scripts/posts.py > /tmp/msg 2>&1; then
+            gh issue comment "$ISSUE" --body-file /tmp/msg
+            exit 1
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add posts.json index.html
+          if ! git diff --cached --quiet; then
+            git commit -m "Update LinkedIn posts (#$ISSUE)"
+            git push origin main
+            gh api -X POST "repos/$GH_REPO/pages/builds" || echo "Pages builds on its own"
+          fi
+          gh issue comment "$ISSUE" --body-file /tmp/msg
+          gh issue close "$ISSUE"

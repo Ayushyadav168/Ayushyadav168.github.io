@@ -1,0 +1,32 @@
+name: LinkedIn post
+description: Add a LinkedIn post to the portfolio, or remove one
+title: "LinkedIn post"
+body:
+  - type: input
+    attributes:
+      label: Post link
+      description: On LinkedIn, open the three dots on the post and choose "Copy link to post".
+      placeholder: https://www.linkedin.com/posts/...
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Post text
+      description: Paste the post. The first line becomes the title and the next lines the summary.
+  - type: input
+    attributes:
+      label: Title
+      description: Optional. Only if you want a different title.
+  - type: input
+    attributes:
+      label: Summary
+      description: Optional. Only if you want a different summary.
+  - type: dropdown
+    attributes:
+      label: What to do
+      options:
+        - Add to portfolio
+        - Remove from portfolio
+      default: 0
+    validations:
+      required: true
