@@ -10,7 +10,8 @@ IST = datetime.timezone(datetime.timedelta(hours=5, minutes=30))
 
 def fields(body):
     out = {}
-    for part in re.split(r"(?m)^### ", body.replace("\r\n", "\n"))[1:]:
+    names = "Post link|Post text|Title|Summary|What to do"  # so a "### " inside a post is left alone
+    for part in re.split(rf"(?m)^### (?=(?:{names})$)", body.replace("\r\n", "\n"))[1:]:
         name, _, value = part.partition("\n")
         value = value.strip()
         out.setdefault(name.strip(), "" if value == "_No response_" else value)
@@ -55,7 +56,7 @@ def render(posts):
 def main():
     posts = json.load(open(DATA, encoding="utf-8"))
     f = fields(json.load(open(os.environ["GITHUB_EVENT_PATH"], encoding="utf-8"))["issue"]["body"] or "")
-    kind, pid = post_ref(f.get("Post link", ""))
+    kind, pid = post_ref(os.environ.get("PUBLISHED_LINK") or f.get("Post link", ""))
     rest = [p for p in posts if p["id"] != pid]
     if f.get("What to do", "").startswith("Remove"):
         if len(rest) == len(posts):

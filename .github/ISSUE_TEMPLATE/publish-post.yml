@@ -1,0 +1,21 @@
+name: Publish post
+description: Publish a text post on LinkedIn and the portfolio together
+title: "Publish post"
+body:
+  - type: markdown
+    attributes:
+      value: "This goes live on LinkedIn as soon as you submit. Text only, up to 3,000 characters."
+  - type: textarea
+    attributes:
+      label: Post text
+      description: Exactly as it should appear on LinkedIn. The first line becomes the title on the portfolio.
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Title
+      description: Optional. A different title for the portfolio.
+  - type: input
+    attributes:
+      label: Summary
+      description: Optional. A different summary for the portfolio.

@@ -11,7 +11,7 @@ concurrency:
 jobs:
   update:
     # Anyone can open an issue on a public repo, so only the owner's issues are used.
-    if: github.event.issue.user.login == github.repository_owner && startsWith(github.event.issue.title, 'LinkedIn post')
+    if: github.event.issue.user.login == github.repository_owner && (startsWith(github.event.issue.title, 'LinkedIn post') || startsWith(github.event.issue.title, 'Publish post'))
     runs-on: ubuntu-latest
     env:
       GH_TOKEN: ${{ github.token }}
@@ -21,6 +21,18 @@ jobs:
       - uses: actions/checkout@v4
         with:
           ref: main
+      - name: Publish on LinkedIn
+        if: startsWith(github.event.issue.title, 'Publish post')
+        env:
+          LINKEDIN_TOKEN: ${{ secrets.LINKEDIN_TOKEN }}
+          RUN_ATTEMPT: ${{ github.run_attempt }}
+        run: |
+          if ! python3 .github/scripts/publish.py > /tmp/link 2>&1; then
+            gh issue comment "$ISSUE" --body-file /tmp/link
+            exit 1
+          fi
+          echo "PUBLISHED_LINK=$(tail -1 /tmp/link)" >> "$GITHUB_ENV"
+          gh issue comment "$ISSUE" --body "LinkedIn par post ho gayi: $(tail -1 /tmp/link)"
       - name: Update the site
         run: |
           if ! python3 .github/scripts/posts.py > /tmp/msg 2>&1; then
